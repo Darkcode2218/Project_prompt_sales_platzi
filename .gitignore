@@ -1,0 +1,15 @@
+# Archivos de datos de prospectos reales (no subir al repo)
+prospects/*/
+!prospects/templates/
+
+# Outputs generados (opcionales — subir solo si el equipo quiere compartirlos)
+# outputs/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
